@@ -30,25 +30,41 @@ class SharedLibraries extends Component {
   }
 
   componentDidMount() {
+    console.log('SharedLibraries componentDidMount - props.repoList:', this.props.repoList);
+    
     if (!this.props.repoList) {
+      console.log('SharedLibraries componentDidMount - calling API listRepos');
       seafileAPI.listRepos({ type: 'shared' }).then((res) => {
+        console.log('SharedLibraries componentDidMount - API response:', res);
+        console.log('SharedLibraries componentDidMount - res.data.repos:', res.data.repos);
+        
         let repoList = res.data.repos.map((item) => {
+          console.log('SharedLibraries componentDidMount - mapping item:', item);
           return new Repo(item);
         });
+        
+        console.log('SharedLibraries componentDidMount - mapped repoList:', repoList);
+        
         this.setState({
           loading: false,
           items: Utils.sortRepos(repoList, this.state.sortBy, this.state.sortOrder)
+        }, () => {
+          console.log('SharedLibraries componentDidMount - state updated, items:', this.state.items);
         });
       }).catch((error) => {
+        console.error('SharedLibraries componentDidMount - API error:', error);
         this.setState({
           loading: false,
           errorMsg: Utils.getErrorMsg(error, true)
         });
       });
     } else {
+      console.log('SharedLibraries componentDidMount - using props.repoList');
       this.setState({
         loading: false,
         items: this.props.repoList
+      }, () => {
+        console.log('SharedLibraries componentDidMount - state updated from props, items:', this.state.items);
       });
     }
   }
@@ -151,6 +167,52 @@ class SharedLibraries extends Component {
               </h4>
               {this.renderSortIconInMobile()}
             </div>
+
+            {/* SANG DA SUA */}
+            {/* Thêm tabs Files/Folders cho inAllLibs */}
+            <div className="shared-tabs-container mb-3" style={{
+              borderBottom: '1px solid #e9ecef'
+            }}>
+              <div className="nav nav-tabs" style={{
+                borderBottom: 'none'
+              }}>
+                <button 
+                  className={`nav-link ${activeTab === 'files' ? 'active' : ''}`}
+                  onClick={() => this.switchTab('files')}
+                  style={{
+                    border: 'none',
+                    background: 'none',
+                    color: activeTab === 'files' ? '#007bff' : '#6c757d',
+                    padding: '0.5rem 1rem',
+                    marginRight: '0.5rem',
+                    borderRadius: '0.25rem 0.25rem 0 0',
+                    cursor: 'pointer',
+                    borderBottom: activeTab === 'files' ? '2px solid #007bff' : 'none'
+                  }}
+                >
+                  <span className="sf3-font-file sf3-font nav-icon" aria-hidden="true"></span>
+                  {gettext('Files')}
+                </button>
+                <button 
+                  className={`nav-link ${activeTab === 'folders' ? 'active' : ''}`}
+                  onClick={() => this.switchTab('folders')}
+                  style={{
+                    border: 'none',
+                    background: 'none',
+                    color: activeTab === 'folders' ? '#007bff' : '#6c757d',
+                    padding: '0.5rem 1rem',
+                    marginRight: '0.5rem',
+                    borderRadius: '0.25rem 0.25rem 0 0',
+                    cursor: 'pointer',
+                    borderBottom: activeTab === 'folders' ? '2px solid #007bff' : 'none'
+                  }}
+                >
+                  <span className="sf3-font-folder sf3-font nav-icon" aria-hidden="true"></span>
+                  {gettext('Folders')}
+                </button>
+              </div>
+            </div>
+            {/* SANG DA SUA END */}
 
             {/* SANG DA SUA */}
             {this.renderContent(currentViewMode, filteredItems)}

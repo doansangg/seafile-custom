@@ -973,9 +973,9 @@
       "name": "static/js/9997.5762e075.chunk.js",
       "path": "/home/sea/Music/share-file-repo-new-replay-dev/seahub/frontend/build/frontend/static/js/9997.5762e075.chunk.js"
     },
-    "static/js/app.2f8db240.js": {
-      "name": "static/js/app.2f8db240.js",
-      "path": "/home/sea/Music/share-file-repo-new-replay-dev/seahub/frontend/build/frontend/static/js/app.2f8db240.js"
+    "static/js/app.7ba33fd8.js": {
+      "name": "static/js/app.7ba33fd8.js",
+      "path": "/home/sea/Music/share-file-repo-new-replay-dev/seahub/frontend/build/frontend/static/js/app.7ba33fd8.js"
     },
     "static/js/commons.183a8287.js": {
       "name": "static/js/commons.183a8287.js",
@@ -1057,9 +1057,9 @@
       "name": "static/js/repoSnapshot.bd54e59e.js",
       "path": "/home/sea/Music/share-file-repo-new-replay-dev/seahub/frontend/build/frontend/static/js/repoSnapshot.bd54e59e.js"
     },
-    "static/js/runtime.8490e450.js": {
-      "name": "static/js/runtime.8490e450.js",
-      "path": "/home/sea/Music/share-file-repo-new-replay-dev/seahub/frontend/build/frontend/static/js/runtime.8490e450.js"
+    "static/js/runtime.bd92e2cf.js": {
+      "name": "static/js/runtime.bd92e2cf.js",
+      "path": "/home/sea/Music/share-file-repo-new-replay-dev/seahub/frontend/build/frontend/static/js/runtime.bd92e2cf.js"
     },
     "static/js/sdocFileHistory.054bfd5f.js": {
       "name": "static/js/sdocFileHistory.054bfd5f.js",
@@ -1252,275 +1252,275 @@
   },
   "chunks": {
     "app": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/app.9e2967dd.css",
-      "static/js/app.2f8db240.js"
+      "static/js/app.7ba33fd8.js"
     ],
     "draft": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/draft.eaa2a5da.css",
       "static/js/draft.76f2577d.js"
     ],
     "excalidrawEditor": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/excalidrawEditor.092ffeb9.css",
       "static/js/excalidrawEditor.f2ffde8d.js"
     ],
     "fileHistory": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/fileHistory.71ad2bae.css",
       "static/js/fileHistory.5014dafe.js"
     ],
     "fileHistoryOld": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/fileHistoryOld.cf4190e1.css",
       "static/js/fileHistoryOld.01332289.js"
     ],
     "fileView": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/fileView.1bcaa282.css",
       "static/js/fileView.52de7559.js"
     ],
     "historyTrashFileView": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/historyTrashFileView.e62b1caf.css",
       "static/js/historyTrashFileView.d02ace1d.js"
     ],
     "institutionAdmin": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/js/institutionAdmin.850eea5b.js"
     ],
     "markdownEditor": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/markdownEditor.f6a26699.css",
       "static/js/markdownEditor.3c5650e2.js"
     ],
     "orgAdmin": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/orgAdmin.131aeef2.css",
       "static/js/orgAdmin.cc6f7494.js"
     ],
     "plainMarkdownEditor": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/plainMarkdownEditor.c20ae90f.css",
       "static/js/plainMarkdownEditor.6bbae92f.js"
     ],
     "repoFolderTrash": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/repoFolderTrash.7c99f0ca.css",
       "static/js/repoFolderTrash.27da192b.js"
     ],
     "repoHistory": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/repoHistory.79336166.css",
       "static/js/repoHistory.b2609c70.js"
     ],
     "repoSnapshot": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/repoSnapshot.08027567.css",
       "static/js/repoSnapshot.bd54e59e.js"
     ],
     "sdocFileHistory": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/sdocFileHistory.8db275e5.css",
       "static/js/sdocFileHistory.054bfd5f.js"
     ],
     "sdocPublishedRevision": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/sdocPublishedRevision.6ad76698.css",
       "static/js/sdocPublishedRevision.7b2fd121.js"
     ],
     "settings": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/settings.7199ead5.css",
       "static/js/settings.e5870f3e.js"
     ],
     "sharedDirView": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/sharedDirView.bc18ffef.css",
       "static/js/sharedDirView.db2e5b34.js"
     ],
     "sharedFileViewAudio": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/sharedFileViewAudio.0870414f.css",
       "static/js/sharedFileViewAudio.9305fa52.js"
     ],
     "sharedFileViewDocument": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/js/sharedFileViewDocument.5b24edf1.js"
     ],
     "sharedFileViewExdraw": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/sharedFileViewExdraw.a2237f95.css",
       "static/js/sharedFileViewExdraw.14a0e1cf.js"
     ],
     "sharedFileViewImage": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/sharedFileViewImage.84651580.css",
       "static/js/sharedFileViewImage.3d2cbf52.js"
     ],
     "sharedFileViewMarkdown": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/sharedFileViewMarkdown.48c820f7.css",
       "static/js/sharedFileViewMarkdown.7337f08e.js"
     ],
     "sharedFileViewPDF": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/js/sharedFileViewPDF.c7afb061.js"
     ],
     "sharedFileViewSdoc": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/sharedFileViewSdoc.9de58453.css",
       "static/js/sharedFileViewSdoc.59e1b4d8.js"
     ],
     "sharedFileViewSpreadsheet": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/sharedFileViewSpreadsheet.aea7959b.css",
       "static/js/sharedFileViewSpreadsheet.f9b3db05.js"
     ],
     "sharedFileViewSVG": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/sharedFileViewSVG.e2d59eb8.css",
       "static/js/sharedFileViewSVG.464c73aa.js"
     ],
     "sharedFileViewText": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/sharedFileViewText.a8d83c08.css",
       "static/js/sharedFileViewText.e3dc2c0d.js"
     ],
     "sharedFileViewUnknown": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/js/sharedFileViewUnknown.74f41017.js"
     ],
     "sharedFileViewVideo": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/sharedFileViewVideo.4649973e.css",
       "static/js/sharedFileViewVideo.f7f152cb.js"
     ],
     "subscription": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/subscription.39e7e396.css",
       "static/js/subscription.e6b35c31.js"
     ],
     "sysAdmin": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/sysAdmin.e1ffbe1e.css",
       "static/js/sysAdmin.a472c9d5.js"
     ],
     "TCAccept": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/TCAccept.b6a1c3b5.css",
       "static/js/TCAccept.59909828.js"
     ],
     "TCView": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/TCView.b6a1c3b5.css",
       "static/js/TCView.a0e94cda.js"
     ],
     "tldrawEditor": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/tldrawEditor.249e5469.css",
       "static/js/tldrawEditor.13c13651.js"
     ],
     "uploadLink": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/uploadLink.e5a87aa8.css",
       "static/js/uploadLink.0cea1ad5.js"
     ],
     "viewFileCollaboraOnline": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/js/viewFileCollaboraOnline.6c5bacb5.js"
     ],
     "viewFileDocument": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/js/viewFileDocument.2555f53f.js"
     ],
     "viewFileOnlyoffice": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/js/viewFileOnlyoffice.357f699e.js"
     ],
     "viewFileSdoc": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/viewFileSdoc.a2f2bc12.css",
       "static/js/viewFileSdoc.f298d378.js"
     ],
     "viewFileSpreadsheet": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/viewFileSpreadsheet.aea7959b.css",
       "static/js/viewFileSpreadsheet.418d37d1.js"
     ],
     "viewFileText": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/viewFileText.c77fd83c.css",
       "static/js/viewFileText.503d8baa.js"
     ],
     "wiki": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/commons.0c147295.css",
       "static/js/commons.183a8287.js",
       "static/css/wiki.ac7da5b9.css",
       "static/js/wiki.a7abd4c1.js"
     ],
     "wiki2": [
-      "static/js/runtime.8490e450.js",
+      "static/js/runtime.bd92e2cf.js",
       "static/css/wiki2.c0df53c5.css",
       "static/js/wiki2.1f76297d.js"
     ]
